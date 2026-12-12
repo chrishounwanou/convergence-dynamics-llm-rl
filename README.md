@@ -1,4 +1,4 @@
-# Convergence Dynamics of LLM-Augmented Reinforcement Learning: code
+# Convergence Dynamics of LLM-Augmented Reinforcement Learning
 
 This folder reproduces every figure and table of the paper
 *Convergence Dynamics of LLM-Augmented Reinforcement Learning*
