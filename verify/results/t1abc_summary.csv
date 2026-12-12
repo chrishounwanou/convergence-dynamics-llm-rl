@@ -1,0 +1,9 @@
+regime,B,mean_final_error,mean_realized_sup_eps,max_abs_final_minus_realized,t1a_asymptote,t1c_value_sigma_B_over_sqrt3
+adversarial,0.1,0.101583,0.1,0.00160213,1.9,0.141321
+adversarial,0.5,0.501535,0.5,0.00158318,9.5,0.706604
+adversarial,1,1.00144,1,0.00152831,19,1.41321
+adversarial,2,2.00125,2,0.00135056,38,2.82641
+distributional,0.1,0.0886856,0.088365,0.00157771,1.9,0.141321
+distributional,0.5,0.44702,0.44762,0.00157617,9.5,0.706604
+distributional,1,0.923287,0.923286,0.0015198,19,1.41321
+distributional,2,1.77171,1.77195,0.00136738,38,2.82641
