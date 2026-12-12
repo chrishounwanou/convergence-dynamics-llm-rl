@@ -1,5 +1,9 @@
 # Convergence Dynamics of LLM-Augmented Reinforcement Learning
 
+<p align="center">
+  <img src="assets/overview.gif" alt="Animated overview of the paper" width="800">
+</p>
+
 This repository contains the code that reproduces every figure and table of the paper
 *Convergence Dynamics of LLM-Augmented Reinforcement Learning*
 (Hounwanou, Eze, Gaba, 2026), the companion of
