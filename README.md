@@ -84,7 +84,7 @@ If you use this code, please cite the paper and its companion:
 @article{hounwanou2026convergence,
   author  = {Christophe D. Hounwanou and John Emeka Eze and Ya\'e U. Gaba},
   title   = {Convergence Dynamics of {LLM}-Augmented Reinforcement Learning},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  journal = {arXiv preprint arXiv:2612.19654},
   year    = {2026}
 }
 
